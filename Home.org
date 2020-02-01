@@ -1,1 +1,3 @@
 * Git Sync Spoon
+
+- [[https://github.com/gcv/git-sync-spoon/wiki/version.txt][Latest version]].
